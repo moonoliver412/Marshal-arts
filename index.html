@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaizen Martial Arts Academy — BJJ, Muay Thai, Boxing & Karate in Nairobi</title>
+  <meta name="description" content="Kaizen is a martial arts academy in Westlands, Nairobi. Brazilian jiu-jitsu, muay thai, boxing and karate, coached by ranked instructors. Your first class is free." />
+  <meta name="theme-color" content="#030B11" />
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kaizen Martial Arts Academy — Nairobi" />
+  <meta property="og:description" content="Show up, train hard, get better. BJJ, muay thai, boxing and karate, coached by ranked instructors. First class free." />
+  <meta property="og:locale" content="en_KE" />
+
+  <!-- Favicon: the enso mark, navy on sage -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c0d0c0'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23030B11' stroke-width='9' stroke-linecap='round' stroke-dasharray='158 30' transform='rotate(48 50 50)'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Romanesco&family=Fragment+Mono&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ───────────────────────── banner + nav ───────────────────────── -->
+  <div class="nav-banner">Free intro class every Saturday morning · Westlands, Nairobi</div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#top" aria-label="Kaizen — home">
+        <svg class="enso" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor"
+                  stroke-width="11" stroke-linecap="round"
+                  stroke-dasharray="200 39" transform="rotate(48 50 50)" />
+        </svg>
+        <span class="nav-logo-text">Kaizen<span>.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="disciplines.html">Disciplines</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="instructors.html">Coaches</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="enroll.html">Book free trial</a>
+
+      <button class="nav-burger" id="burger" aria-label="Open menu"
+              aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- fullscreen mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu-links" aria-label="Mobile">
+      <a href="disciplines.html">Disciplines</a>
+      <a href="techniques.html">Techniques</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="instructors.html">Coaches</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary mobile-menu-cta" href="enroll.html">Book a free trial →</a>
+  </div>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ───────────────────────── hero ───────────────────────── -->
+    <section class="hero bg-navy">
+      <div class="page-wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Martial arts academy · Nairobi</p>
+          <h1 class="h-display hero-title reveal">Show up. Train hard. Get <em>better.</em></h1>
+          <p class="lead hero-sub reveal">
+            Brazilian jiu-jitsu, muay thai, boxing and karate — coached by ranked
+            instructors in a room built to push you. Your first class is free.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#trial">Book a free trial →</a>
+            <a class="btn btn-outline" href="disciplines.html">See the programs</a>
+          </div>
+          <ul class="hero-trust reveal">
+            <li><strong>1,200+</strong> students trained</li>
+            <li><strong>18</strong> black belts forged</li>
+            <li>On the mat since <strong>2009</strong></li>
+          </ul>
+        </div>
+
+        <figure class="hero-card reveal">
+          <div class="media media-portrait">
+            <img alt="Head coach drilling technique on the mat"
+                 data-seed="kaizen-coach" data-w="880" data-h="1100"
+                 loading="eager" fetchpriority="high"
+                 src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=80&auto=format&fit=crop" />
+          </div>
+          <figcaption class="hero-card-meta">
+            <div>
+              <span class="hero-card-name">Coach David Mwangi</span>
+              <span class="hero-card-role">Head coach · BJJ black belt</span>
+            </div>
+            <a class="pill-mini" href="#trial">Let's talk</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── marquee + affiliations ───────────────────────── -->
+    <section class="bg-sage section-sm">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marquee">
+          <span class="marquee-item">Brazilian Jiu-Jitsu</span><span class="dot">·</span>
+          <span class="marquee-item mono">40 classes / week</span><span class="dot">·</span>
+          <span class="marquee-item">Muay Thai</span><span class="dot">·</span>
+          <span class="marquee-item mono">6 disciplines</span><span class="dot">·</span>
+          <span class="marquee-item">Boxing</span><span class="dot">·</span>
+          <span class="marquee-item mono">open 7 days</span><span class="dot">·</span>
+          <span class="marquee-item">Karate</span><span class="dot">·</span>
+          <span class="marquee-item mono">classes capped at 16</span><span class="dot">·</span>
+          <span class="marquee-item">Kids Dojo</span><span class="dot">·</span>
+          <span class="marquee-item">Strength &amp; Conditioning</span><span class="dot">·</span>
+        </div>
+      </div>
+
+      <div class="page-wrap">
+        <p class="strip-label eyebrow reveal">Trained to recognised standards</p>
+        <ul class="aff-strip reveal">
+          <li class="aff-tile">IBJJF</li>
+          <li class="aff-tile">WKF Karate</li>
+          <li class="aff-tile">Muay Thai Council</li>
+          <li class="aff-tile">Boxing Kenya</li>
+          <li class="aff-tile">SafeSport Kids</li>
+          <li class="aff-tile">Nairobi Fight League</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── programs bento ───────────────────────── -->
+    <section class="bg-sage section" id="programs">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Programs</p>
+          <h2 class="h-1 reveal">Six disciplines. One <em>standard.</em></h2>
+          <p class="lead section-intro reveal">
+            Walk in with no experience or a competition record — every program has
+            a lane for you, and a coach watching it.
+          </p>
+        </div>
+
+        <div class="bento">
+          <a class="prog-card wide reveal" href="discipline.html?d=brazilian-jiu-jitsu">
+            <div class="media">
+              <img alt="Two students rolling during a jiu-jitsu class" loading="lazy"
+                   data-seed="kaizen-bjj" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">All levels</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Gi</span><span class="tag">No-Gi</span><span class="tag">Sparring</span></div>
+              <h3 class="prog-title">Brazilian Jiu-Jitsu</h3>
+              <p class="prog-desc">Leverage over strength. Learn to stay calm and control any situation on the ground.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-card reveal" href="discipline.html?d=muay-thai">
+            <div class="media">
+              <img alt="Muay thai padwork during training" loading="lazy"
+                   data-seed="kaizen-muaythai" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">All levels</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Pads</span><span class="tag">Clinch</span></div>
+              <h3 class="prog-title">Muay Thai</h3>
+              <p class="prog-desc">The art of eight limbs — sharp striking, real conditioning, zero ego.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-card reveal" href="discipline.html?d=boxing">
+            <div class="media">
+              <img alt="Boxer working the heavy bag" loading="lazy"
+                   data-seed="kaizen-boxing" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1517438476312-10d79c077509?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">All levels</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Footwork</span><span class="tag">Bagwork</span></div>
+              <h3 class="prog-title">Boxing</h3>
+              <p class="prog-desc">Hands, head movement, footwork. The fundamentals that change everything.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-card wide reveal" href="discipline.html?d=karate">
+            <div class="media">
+              <img alt="Karate students practising kata" loading="lazy"
+                   data-seed="kaizen-karate" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1555597408-26bc8e548a46?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">Kyokushin</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Kata</span><span class="tag">Kumite</span><span class="tag">Grading</span></div>
+              <h3 class="prog-title">Karate</h3>
+              <p class="prog-desc">Traditional discipline with a modern edge. Structured grading from white belt to black.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-card reveal" href="discipline.html?d=kids-dojo">
+            <div class="media">
+              <img alt="Children in a martial arts class for kids" loading="lazy"
+                   data-seed="kaizen-kids" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">Ages 5–12</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Focus</span><span class="tag">Respect</span></div>
+              <h3 class="prog-title">Kids Dojo</h3>
+              <p class="prog-desc">Discipline they carry off the mat — coordination, confidence and respect.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-card reveal" href="discipline.html?d=strength-conditioning">
+            <div class="media">
+              <img alt="Strength and conditioning training for fighters" loading="lazy"
+                   data-seed="kaizen-strength" data-w="900" data-h="600"
+                   src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=80&auto=format&fit=crop" />
+              <span class="stat-pill">Members</span>
+            </div>
+            <div class="prog-body">
+              <div class="tags"><span class="tag">Mobility</span><span class="tag">Power</span></div>
+              <h3 class="prog-title">Strength &amp; Conditioning</h3>
+              <p class="prog-desc">Built for fighters. Move better, hit harder, recover faster.</p>
+              <span class="arrow-circle" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="prog-cta reveal" href="enroll.html">
+            <span class="eyebrow">Start here</span>
+            <p class="prog-cta-text">Not sure where to start? Book a free assessment and we'll point you to the right mat.</p>
+            <span class="prog-cta-link">Book a free assessment →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── why us ───────────────────────── -->
+    <section class="bg-navy section" id="why">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Why Kaizen</p>
+          <h2 class="h-1 reveal">A dojo that actually <em>coaches.</em></h2>
+        </div>
+
+        <div class="why-row">
+          <div class="why-card why-stat reveal">
+            <span class="why-big" data-count="98" data-suffix="%">0</span>
+            <p class="why-stat-label">of trial students stay past their first month.</p>
+          </div>
+          <div class="why-card why-rating reveal">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p class="why-rating-score">4.9 / 5</p>
+            <p class="why-rating-label">average from 320+ Google reviews</p>
+          </div>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar reveal">
+            <span class="pillar-arrow" aria-hidden="true">→</span>
+            <h3 class="pillar-title">Ranked, certified coaches</h3>
+            <p class="pillar-desc">Every instructor holds a recognised black belt or a verified pro record. You learn from people who have done it.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-arrow" aria-hidden="true">→</span>
+            <h3 class="pillar-title">Small classes, real corrections</h3>
+            <p class="pillar-desc">Sessions are capped at 16. A coach sees your mistakes and fixes them — every single class.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-arrow" aria-hidden="true">→</span>
+            <h3 class="pillar-title">A clear path to black belt</h3>
+            <p class="pillar-desc">A structured curriculum, honest gradings and a route mapped from your first day forward.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── training tracks ───────────────────────── -->
+    <section class="bg-sage section" id="tracks">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Ways to train</p>
+          <h2 class="h-1 reveal">Pick the <em>pace</em> that fits your life.</h2>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card reveal">
+            <span class="track-num">001</span>
+            <h3 class="track-title">Group classes</h3>
+            <p class="track-desc">Our core. Coached, structured sessions across all six disciplines, every day of the week.</p>
+            <div class="tags"><span class="tag">All levels</span><span class="tag">Drop-in</span></div>
+            <a class="track-cta" href="#trial">See the schedule →</a>
+          </article>
+
+          <article class="track-card reveal">
+            <span class="track-num">002</span>
+            <h3 class="track-title">Private coaching</h3>
+            <p class="track-desc">One-on-one with a head coach. The fastest way to fix technique and accelerate your grading.</p>
+            <div class="tags"><span class="tag">1-on-1</span><span class="tag">By appointment</span></div>
+            <a class="track-cta" href="#trial">Book a session →</a>
+          </article>
+
+          <article class="track-card reveal">
+            <span class="track-num">003</span>
+            <h3 class="track-title">Open mat &amp; sparring</h3>
+            <p class="track-desc">Supervised free training. Roll, spar and drill — apply what you learned at your own pace.</p>
+            <div class="tags"><span class="tag">Members</span><span class="tag">Weekends</span></div>
+            <a class="track-cta" href="#trial">Learn more →</a>
+          </article>
+
+          <article class="track-card reveal">
+            <span class="track-num">004</span>
+            <h3 class="track-title">Competition team</h3>
+            <p class="track-desc">For students chasing the podium. Camp-style training, corner support and travel.</p>
+            <div class="tags"><span class="tag">By invite</span><span class="tag">Comp prep</span></div>
+            <a class="track-cta" href="#trial">Ask about tryouts →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── curriculum tabs ───────────────────────── -->
+    <section class="bg-navy section" id="curriculum">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">The curriculum</p>
+          <h2 class="h-1 reveal">From your first fall to your <em>black belt.</em></h2>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tablist" role="tablist" aria-label="Curriculum stages">
+            <button class="tab is-active" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1">Foundation</button>
+            <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Intermediate</button>
+            <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" tabindex="-1">Advanced</button>
+            <button class="tab" role="tab" id="tab-4" aria-selected="false" aria-controls="panel-4" tabindex="-1">Black belt path</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" tabindex="0">
+            <span class="panel-stage">Months 0–6</span>
+            <h3 class="panel-title">Foundation</h3>
+            <p class="panel-desc">No experience needed. You build a base — how to move, how to fall, how to stay calm under pressure — before anything else.</p>
+            <ul class="panel-list">
+              <li>→ Safe falling, framing and core defensive positions</li>
+              <li>→ Fundamental strikes and stance for your discipline</li>
+              <li>→ A fitness baseline that makes every later class easier</li>
+              <li>→ Mat etiquette and the language of the dojo</li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" tabindex="0" hidden>
+            <span class="panel-stage">Months 6–24</span>
+            <h3 class="panel-title">Intermediate</h3>
+            <p class="panel-desc">Technique starts to link together. You drill live, spar with control, and earn your first gradings.</p>
+            <ul class="panel-list">
+              <li>→ Chaining technique into sequences under resistance</li>
+              <li>→ Controlled live sparring and positional rounds</li>
+              <li>→ Your first one or two belt gradings</li>
+              <li>→ Finding the game that suits your body</li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" tabindex="0" hidden>
+            <span class="panel-stage">Years 2–5</span>
+            <h3 class="panel-title">Advanced</h3>
+            <p class="panel-desc">You sharpen an A-game, start helping newer students, and decide whether competition is your path.</p>
+            <ul class="panel-list">
+              <li>→ Refining and defending a personal A-game</li>
+              <li>→ Assisting in class and coaching fundamentals</li>
+              <li>→ Optional competition prep and corner experience</li>
+              <li>→ The instructor track opens up</li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" tabindex="0" hidden>
+            <span class="panel-stage">5+ years</span>
+            <h3 class="panel-title">Black belt path</h3>
+            <p class="panel-desc">Mastery and mentorship. The black belt isn't an end — it's the standard the rest of the room is measured against.</p>
+            <ul class="panel-list">
+              <li>→ Deep technical command across every position</li>
+              <li>→ Leading classes and mentoring the next generation</li>
+              <li>→ Representing Kaizen at regional and national level</li>
+              <li>→ A lifelong practice of continuous improvement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── stats counter ───────────────────────── -->
+    <section class="bg-sage section">
+      <div class="page-wrap">
+        <div class="stats bg-navy">
+          <div class="stat">
+            <p class="stat-num"><span data-count="1200">0</span><em>+</em></p>
+            <p class="stat-label">students trained</p>
+          </div>
+          <div class="stat">
+            <p class="stat-num"><span data-count="18">0</span><em>★</em></p>
+            <p class="stat-label">black belts forged</p>
+          </div>
+          <div class="stat">
+            <p class="stat-num"><span data-count="40">0</span><em>/wk</em></p>
+            <p class="stat-label">classes on the timetable</p>
+          </div>
+          <div class="stat">
+            <p class="stat-num"><span data-count="15">0</span><em>yrs</em></p>
+            <p class="stat-label">on the mat in Nairobi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── technique showcase ───────────────────────── -->
+    <section class="bg-navy section" id="technique">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Technique</p>
+          <h2 class="h-1 reveal">Watch a strike <em>break down.</em></h2>
+          <p class="lead section-intro reveal">
+            Every technique is built from the floor up. Pick one and watch where
+            the power really comes from — then see the full breakdown.
+          </p>
+        </div>
+
+        <div id="showcase" class="reveal">
+          <div class="showcase-tabs" data-sc-tabs role="tablist" aria-label="Choose a technique"></div>
+          <div class="showcase-grid">
+            <div class="kz-stage showcase-stage" data-sc-stage></div>
+            <div class="showcase-panel" data-sc-panel></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── instructors ───────────────────────── -->
+    <section class="bg-sage section" id="instructors">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">The coaches</p>
+          <h2 class="h-1 reveal">Learn from people who've <em>done it.</em></h2>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-tile reveal">
+            <div class="media media-portrait">
+              <img alt="Coach David Mwangi" loading="lazy"
+                   data-seed="kaizen-coach1" data-w="800" data-h="1000"
+                   src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=800&q=80&auto=format&fit=crop" />
+            </div>
+            <div class="team-meta">
+              <div>
+                <span class="team-name">David Mwangi</span>
+                <span class="team-role">Head coach · BJJ black belt</span>
+              </div>
+              <span class="arrow-circle sm" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <article class="team-tile reveal">
+            <div class="media media-portrait">
+              <img alt="Coach Aisha Otieno" loading="lazy"
+                   data-seed="kaizen-coach2" data-w="800" data-h="1000"
+                   src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80&auto=format&fit=crop" />
+            </div>
+            <div class="team-meta">
+              <div>
+                <span class="team-name">Aisha Otieno</span>
+                <span class="team-role">Muay Thai · former national champion</span>
+              </div>
+              <span class="arrow-circle sm" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <article class="team-tile reveal">
+            <div class="media media-portrait">
+              <img alt="Coach Brian Kamau" loading="lazy"
+                   data-seed="kaizen-coach3" data-w="800" data-h="1000"
+                   src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80&auto=format&fit=crop" />
+            </div>
+            <div class="team-meta">
+              <div>
+                <span class="team-name">Brian Kamau</span>
+                <span class="team-role">Boxing · 12–2 pro record</span>
+              </div>
+              <span class="arrow-circle sm" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <a class="team-tile team-apply reveal" href="#trial">
+            <span class="eyebrow">Join the team</span>
+            <p class="team-apply-text">We're always looking for ranked instructors who coach with patience.</p>
+            <span class="team-apply-link">Apply to coach →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── testimonials ───────────────────────── -->
+    <section class="bg-navy section" id="stories">
+      <div class="page-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Student stories</p>
+          <h2 class="h-1 reveal">The mat changes <em>people.</em></h2>
+        </div>
+
+        <div class="quotes">
+          <figure class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">&rdquo;</span>
+            <blockquote class="quote-text">I walked in unable to do a single push-up. Eighteen months later I earned my blue belt. This place changes people.</blockquote>
+            <figcaption class="quote-by">
+              <span class="avatar" aria-hidden="true">WM</span>
+              <span><span class="quote-name">Wanjiku M.</span><span class="quote-role">BJJ student · 2 years</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">&rdquo;</span>
+            <blockquote class="quote-text">My son was shy and restless. The Kids Dojo gave him a focus I couldn't. His teachers noticed the change first.</blockquote>
+            <figcaption class="quote-by">
+              <span class="avatar" aria-hidden="true">JO</span>
+              <span><span class="quote-name">James O.</span><span class="quote-role">Parent · Kids Dojo</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">&rdquo;</span>
+            <blockquote class="quote-text">The coaching is honest. They tell you what's broken, then they show you how to fix it. No ego — all work.</blockquote>
+            <figcaption class="quote-by">
+              <span class="avatar" aria-hidden="true">FC</span>
+              <span><span class="quote-name">Faith C.</span><span class="quote-role">Muay Thai student · 1 year</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── faq ───────────────────────── -->
+    <section class="bg-sage section" id="faq">
+      <div class="page-wrap faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">Questions</p>
+          <h2 class="h-1 reveal">Before your <em>first</em> class.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a1">
+                <span>I've never trained before. Is that okay?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a1" role="region">
+              <p>Yes — most of our students start with zero experience. Every class has a beginner-friendly track, and a coach watches your first sessions closely.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a2">
+                <span>What should I bring to my first class?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a2" role="region">
+              <p>Comfortable workout clothes, a water bottle and a towel. We'll lend you any gear you need for a trial — there's no need to buy anything yet.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a3">
+                <span>How much does membership cost?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a3" role="region">
+              <p>Plans start at KES 6,500 / month for unlimited classes in one discipline, and KES 9,000 for all-access. Your trial class is free — no card required.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a4">
+                <span>Is it safe? I don't want to get hurt.</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a4" role="region">
+              <p>Safety is coached, not assumed. Beginners drill technique before any contact, sparring is supervised and always optional, and classes are capped at 16.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a5">
+                <span>Can my child train here?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a5" role="region">
+              <p>Yes. The Kids Dojo runs for ages 5–12, split into age groups, with coaches trained and vetted for working with children.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a6">
+                <span>Do you offer competition training?</span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a6" role="region">
+              <p>Yes. Our competition team trains camp-style with corner support and travel. It's by invitation, once your coach feels you're ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── book a trial ───────────────────────── -->
+    <section class="bg-navy section" id="trial">
+      <div class="page-wrap trial-grid">
+        <div class="trial-info">
+          <p class="eyebrow reveal">Book a free trial</p>
+          <h2 class="h-2 reveal">Your first class is <em>on us.</em></h2>
+          <p class="lead reveal">Tell us what you'd like to try. We'll confirm a slot within one working day — no card, no commitment.</p>
+
+          <ul class="trial-contact reveal">
+            <li><span class="trial-k">Where</span><span class="trial-v">Ground floor, Westlands · Nairobi</span></li>
+            <li><span class="trial-k">Hours</span><span class="trial-v">Mon–Fri 6am–9pm · Sat 8am–4pm · Sun 9am–1pm</span></li>
+            <li><span class="trial-k">Call</span><span class="trial-v">+254 700 000 000</span></li>
+            <li><span class="trial-k">Email</span><span class="trial-v">train@kaizen.co.ke</span></li>
+          </ul>
+        </div>
+
+        <div class="trial-form-shell reveal">
+          <form class="trial-form" id="trial-form" data-success="trial-success" novalidate>
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input type="text" id="f-name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input type="tel" id="f-phone" name="phone" autocomplete="tel" required />
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-discipline">Discipline</label>
+                <select id="f-discipline" name="discipline" required>
+                  <option value="" selected disabled>Choose one</option>
+                  <option>Brazilian Jiu-Jitsu</option>
+                  <option>Muay Thai</option>
+                  <option>Boxing</option>
+                  <option>Karate</option>
+                  <option>Kids Dojo</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-when">Preferred time</label>
+                <select id="f-when" name="when" required>
+                  <option value="" selected disabled>Choose one</option>
+                  <option>Weekday mornings</option>
+                  <option>Weekday evenings</option>
+                  <option>Weekends</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-msg">Anything we should know? <span class="optional">(optional)</span></label>
+              <textarea id="f-msg" name="message" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Book my free trial →</button>
+            <p class="form-note">By booking you agree to be contacted about your trial. We never share your details.</p>
+          </form>
+
+          <div class="trial-success" id="trial-success" hidden>
+            <span class="success-mark" aria-hidden="true">✓</span>
+            <h3 class="h-3">You're booked in.</h3>
+            <p>Thanks — we've got your request. A coach will confirm your slot within one working day. See you on the mat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────────────────── footer ───────────────────────── -->
+  <footer class="footer bg-navy">
+    <div class="page-wrap">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="nav-logo" href="#top" aria-label="Kaizen — home">
+            <svg class="enso" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor"
+                      stroke-width="11" stroke-linecap="round"
+                      stroke-dasharray="200 39" transform="rotate(48 50 50)" />
+            </svg>
+            <span class="nav-logo-text">Kaizen<span>.</span></span>
+          </a>
+          <p class="footer-tag">A martial arts academy in Nairobi. Show up, train hard, get better.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Programs">
+          <p class="footer-h">Programs</p>
+          <a href="discipline.html?d=brazilian-jiu-jitsu">Brazilian Jiu-Jitsu</a>
+          <a href="discipline.html?d=muay-thai">Muay Thai</a>
+          <a href="discipline.html?d=boxing">Boxing</a>
+          <a href="discipline.html?d=karate">Karate</a>
+          <a href="discipline.html?d=kids-dojo">Kids Dojo</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Academy">
+          <p class="footer-h">Academy</p>
+          <a href="disciplines.html">All disciplines</a>
+          <a href="techniques.html">Technique library</a>
+          <a href="schedule.html">Class schedule</a>
+          <a href="instructors.html">Coaches</a>
+          <a href="index.html#faq">FAQ</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Contact">
+          <p class="footer-h">Contact</p>
+          <a href="tel:+254700000000">+254 700 000 000</a>
+          <a href="mailto:train@kaizen.co.ke">train@kaizen.co.ke</a>
+          <a href="enroll.html">Book a free trial</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">Kaizen<span class="wm-dot">.</span></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="year">2026</span> Kaizen Martial Arts Academy</p>
+        <p class="footer-meta">Westlands, Nairobi · Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/techniques.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

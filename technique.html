@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Technique Breakdown — Kaizen Martial Arts Academy</title>
+  <meta name="description" content="An animated, joint-by-joint martial arts technique breakdown from Kaizen Academy — the key points, the hotspots and how the movement is built." />
+  <meta name="theme-color" content="#030B11" />
+  <meta name="color-scheme" content="dark light" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Technique Breakdown — Kaizen Martial Arts Academy" />
+  <meta property="og:locale" content="en_KE" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c0d0c0'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23030B11' stroke-width='9' stroke-linecap='round' stroke-dasharray='158 30' transform='rotate(48 50 50)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Romanesco&family=Fragment+Mono&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body data-page="technique">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="nav-banner">Free intro class every Saturday morning · Westlands, Nairobi</div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Kaizen — home">
+        <svg class="enso" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor"
+                  stroke-width="11" stroke-linecap="round"
+                  stroke-dasharray="200 39" transform="rotate(48 50 50)" />
+        </svg>
+        <span class="nav-logo-text">Kaizen<span>.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="disciplines.html">Disciplines</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="instructors.html">Coaches</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="enroll.html">Book free trial</a>
+      <button class="nav-burger" id="burger" aria-label="Open menu"
+              aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu-links" aria-label="Mobile">
+      <a href="disciplines.html">Disciplines</a>
+      <a href="techniques.html">Techniques</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="instructors.html">Coaches</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary mobile-menu-cta" href="enroll.html">Book a free trial →</a>
+  </div>
+
+  <main id="main">
+    <div id="tech-page">
+      <section class="subhero bg-navy">
+        <div class="page-wrap subhero-inner">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span class="sep">/</span>
+            <a href="techniques.html">Techniques</a><span class="sep">/</span>
+            <span id="tech-crumb">Technique</span>
+          </nav>
+          <p class="tech-detail-jp reveal" id="tech-jp" aria-hidden="true"></p>
+          <p class="eyebrow reveal" id="tech-eyebrow"></p>
+          <h1 class="h-1 subhero-title reveal" id="tech-name"></h1>
+          <p class="lead subhero-lead reveal">
+            <span id="tech-translation"></span>
+            <span class="sep" aria-hidden="true"> · </span>
+            <span class="badge" id="tech-difficulty"></span>
+          </p>
+        </div>
+      </section>
+
+      <section class="bg-sage section">
+        <div class="page-wrap">
+          <div class="tech-layout">
+            <div class="reveal">
+              <div class="kz-stage" id="tech-stage"></div>
+              <div class="tech-controls">
+                <button class="tech-play" id="tech-play" type="button" aria-pressed="true">
+                  <span class="tech-play-glyph" aria-hidden="true">❙❙</span>Pause
+                </button>
+                <span class="tech-note" id="tech-note">Loops continuously — pause it any time.</span>
+              </div>
+            </div>
+            <div class="tech-detail-card reveal">
+              <p class="tech-detail-desc" id="tech-desc"></p>
+              <p class="tech-block-label">Key points</p>
+              <ul class="keypoints" id="tech-keypoints"></ul>
+              <p class="tech-block-label">Reading the figure</p>
+              <ol class="tech-legend" id="tech-legend"></ol>
+              <a class="coach-link" id="tech-discipline" href="disciplines.html"></a>
+            </div>
+          </div>
+
+          <nav class="pager" aria-label="More techniques">
+            <a class="pager-prev" id="tech-prev" href="techniques.html"></a>
+            <a class="pager-next" id="tech-next" href="techniques.html"></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="bg-navy section">
+        <div class="page-wrap cta-band">
+          <p class="eyebrow reveal">Drill it properly</p>
+          <h2 class="h-2 reveal">Bring it to the <em>mat.</em></h2>
+          <p class="lead reveal">
+            A coach will hold pads, watch your shape and fix it rep by rep.
+            Your first class is free.
+          </p>
+          <a class="btn btn-primary reveal" href="enroll.html">Book a free trial →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer bg-navy">
+    <div class="page-wrap">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html" aria-label="Kaizen — home">
+            <svg class="enso" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor"
+                      stroke-width="11" stroke-linecap="round"
+                      stroke-dasharray="200 39" transform="rotate(48 50 50)" />
+            </svg>
+            <span class="nav-logo-text">Kaizen<span>.</span></span>
+          </a>
+          <p class="footer-tag">A martial arts academy in Nairobi. Show up, train hard, get better.</p>
+        </div>
+        <nav class="footer-col" aria-label="Programs">
+          <p class="footer-h">Programs</p>
+          <a href="discipline.html?d=brazilian-jiu-jitsu">Brazilian Jiu-Jitsu</a>
+          <a href="discipline.html?d=muay-thai">Muay Thai</a>
+          <a href="discipline.html?d=boxing">Boxing</a>
+          <a href="discipline.html?d=karate">Karate</a>
+          <a href="discipline.html?d=kids-dojo">Kids Dojo</a>
+        </nav>
+        <nav class="footer-col" aria-label="Academy">
+          <p class="footer-h">Academy</p>
+          <a href="disciplines.html">All disciplines</a>
+          <a href="techniques.html">Technique library</a>
+          <a href="schedule.html">Class schedule</a>
+          <a href="instructors.html">Coaches</a>
+          <a href="index.html#faq">FAQ</a>
+        </nav>
+        <nav class="footer-col" aria-label="Contact">
+          <p class="footer-h">Contact</p>
+          <a href="tel:+254700000000">+254 700 000 000</a>
+          <a href="mailto:train@kaizen.co.ke">train@kaizen.co.ke</a>
+          <a href="enroll.html">Book a free trial</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">Kaizen<span class="wm-dot">.</span></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="year">2026</span> Kaizen Martial Arts Academy</p>
+        <p class="footer-meta">Westlands, Nairobi · Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/techniques.js" defer></script>
+  <script src="assets/js/pages.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
